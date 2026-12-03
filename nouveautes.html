@@ -130,6 +130,40 @@ hr{
 Retour accueil
 </a>
 <div class="text">
+<!-- VERSION OFFICIELLE 2026.12.02 -->
+<section class="update" id="nouveautes-2026-12-02">
+<h2>2 Décembre 2026 — Nouveautés VasareliMania</h2>
+<p class="release-note">Évolutions du 30 novembre au 2 décembre 2026 — Atelier Formes 3D, version V54</p>
+<h3>2 décembre — Vers de véritables lobes indépendants</h3>
+<ul>
+<li>Ajout de l'option <strong>Fusionné / Indépendant</strong> pour distinguer une surface continue de volumes réellement séparés.</li>
+<li>Amélioration des <strong>contours fermés</strong> de chaque volume, y compris au centre des compositions multiples.</li>
+<li>Reconnaissance automatique des lobes des modèles ABC ; le compteur à 0 indique le mode automatique.</li>
+<li>Prise en charge de compositions telles que les <strong>six rayons de cristal</strong> et les <strong>perles indépendantes</strong>.</li>
+<li>Préparation de variantes des <strong>36 modèles ABC</strong> : conservation des 28 formules compatibles et adaptation de huit formules quartiques (05, 06, 13, 14, 28, 29, 30 et 31) pour obtenir des volumes distincts.</li>
+<li>Conservation des formules d'origine dans l'archive, séparément des variantes modifiées.</li>
+<li>Harmonisation des avertissements de l'Atelier 3D : <strong>fenêtres bordeaux et textes jaunes</strong>, sans boîte blanche.</li>
+</ul>
+<h3>1er décembre — Contours 3D améliorés</h3>
+<ul>
+<li>Ajout du choix <strong>EXTÉRIEURS SEULS</strong>, pour privilégier la silhouette visible de la forme.</li>
+<li>Amélioration des jonctions entre pétales, facettes et régions colorées.</li>
+<li><strong>Contours unifiés</strong> : recherche d'une épaisseur régulière entre silhouettes et séparations internes, à partir de l'image finale et du Z-buffer.</li>
+<li>Conservation des couleurs, des dégradés, des reliefs et du moteur de rendu rapide.</li>
+</ul>
+<h3>30 novembre — Lobes et facettes</h3>
+<ul>
+<li><strong>LOBES STRICTS</strong> : différenciation des régions d'une forme 3D, avec couleurs attribuées par lobe.</li>
+<li><strong>Taille des facettes de 1 à 300 %</strong> : conservation du réglage fin à 1 %, sans remontée automatique à 5 %.</li>
+<li>Optimisations du calcul et du cache pour accélérer la navigation et la reprise de modèles.</li>
+<li>Création et essai de formes florales mathématiques, notamment une tulipe à six pétales.</li>
+</ul>
+<h3>Priorité du moteur 3D</h3>
+<p>La priorité est donnée à la <strong>géométrie correcte des volumes indépendants</strong>, à leurs couleurs propres et à leurs contours fermés. Le lissage ne doit jamais masquer un défaut géométrique.</p>
+<p class="release-note"><strong>État des versions :</strong> les contours unifiés ont été validés lors des essais du 1er décembre. Les variantes des 36 modèles ABC, les ajustements d'interface « Auto » et les avertissements bordeaux du 2 décembre sont des évolutions en cours de test. L'intégration des fichiers .modele3d au Setup MSI est reportée.</p>
+</section>
+<hr/>
+
 <!-- VERSION OFFICIELLE 2026.11.30 -->
 <section class="update" id="nouveautes-2026-11-30">
 <h2>30 novembre 2026 — Rendu 3D, lobes stricts et interface</h2>
