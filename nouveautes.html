@@ -121,6 +121,15 @@ hr{
 .novembre-intro { color:#f4ecd2; }
 
 
+
+/* Table des raccourcis du 24 décembre — sans modifier les anciennes rubriques. */
+.update-2026-12-24 table{width:100%;border-collapse:collapse;text-align:left;margin:8px 0 12px 0;font-size:15px;}
+.update-2026-12-24 th,.update-2026-12-24 td{padding:5px 12px 5px 0;border-bottom:1px solid #88402b;vertical-align:top;}
+.update-2026-12-24 th{color:#ffe7aa;}
+.update-2026-12-24 td:last-child,.update-2026-12-24 thead th:last-child{text-align:right;white-space:nowrap;}
+.update-2026-12-24 ol{margin:5px 0 10px 20px;padding-left:18px;}
+.update-2026-12-24 .note-2026-12-24{margin-top:13px;border-top:1px solid #88402b;}
+@media(max-width:700px){.update-2026-12-24 table{font-size:13px;}.update-2026-12-24 th,.update-2026-12-24 td{padding-right:7px;}}
 </style>
 </head>
 <body>
@@ -130,6 +139,55 @@ hr{
 Retour accueil
 </a>
 <div class="text">
+<!-- VERSION OFFICIELLE 2026.12.24 -->
+<section class="update update-2026-12-24" id="nouveautes-2026-12-24">
+<h2>24 décembre 2026 — Paysages marins, calques et moteur 3D MAX</h2>
+<p class="release-note"><time datetime="2026-12-24">24 décembre 2026</time> · VM-R17 V28DE MAX TEST · .NET Framework 4.8 · Évolutions depuis le 18 décembre</p>
+<h3>Des nuages aux étoiles au-dessus de la mer</h3>
+<p>Dans <strong>TEXTURES FOND</strong>, ouvrez <strong>MER ET CIEL</strong> ou <strong>SABLE MER CIEL</strong>, puis choisissez <strong>NUAGES</strong> ou <strong>CIEL ÉTOILÉ ET GALAXIES 3D</strong>. Chaque paysage garde son choix de ciel.</p>
+<ul>
+<li><strong>Maj + clic</strong> sur le bouton de la texture marine permet de passer directement d’un ciel à l’autre sans changer la mer ni la plage.</li>
+<li>Le <strong>5ᵉ curseur</strong> règle la taille des nuages ou des galaxies selon le ciel choisi.</li>
+<li><strong>COULEURS #</strong> permet de choisir la teinte du ciel étoilé.</li>
+<li>Pour régler les étoiles sans modifier les vagues, utilisez <strong>Maj + molette</strong> sur <strong>TAILLE</strong>, <strong>CONTRASTE</strong> ou <strong>DENSITÉ</strong>. Sur <strong>ORIENTATION</strong>, le même geste fait pivoter les galaxies.</li>
+</ul>
+<p>Dans <strong>SABLE MER CIEL</strong>, le raccord entre la mer et le ciel étoilé suit la légère ondulation de l’horizon, sans bande sombre. Sur <strong>IMAGE 1</strong>, utilisez <strong>Maj + molette</strong> pour déplacer l’horizon et <strong>Alt + molette</strong> pour déplacer le rivage.</p>
+<h3>Quatre réglages pour les vagues</h3>
+<p>En mode <strong>FOND</strong>, placez le pointeur sur <strong>IMAGE 1</strong>. Maintenez la touche choisie et tournez la molette. Pour espacer les vagues, utilisez désormais <strong>E</strong>. La touche <strong>V</strong> permet de les allonger sans les rapprocher.</p>
+<table aria-label="Raccourcis des deux textures marines">
+<thead>
+<tr><th scope="col">Commande</th><th scope="col">Réglage</th><th scope="col">Plage</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">E + molette</th><td>Espacement entre les vagues</td><td>50 à 180 %</td></tr>
+<tr><th scope="row">V + molette</th><td>Longueur des arcs</td><td>50 à 240 %</td></tr>
+<tr><th scope="row">H + molette</th><td>Hauteur et courbure des arcs</td><td>45 à 400 %</td></tr>
+<tr><th scope="row">I + molette</th><td>Irrégularité de chaque vague</td><td>0 à 100 %</td></tr>
+</tbody>
+</table>
+<p>À <strong>0 % d’irrégularité</strong>, vous retrouvez le tracé d’origine. En augmentant cette valeur, vous faites varier la position et la longueur de chaque vague. L’ombre et l’écume suivent le même mouvement.</p>
+<p><strong>RECORD</strong> mémorise le choix du ciel et les réglages des vagues. <strong>REJOUER</strong> les restitue avec la scène.</p>
+<p>Un <strong>clic droit sur IMAGE 1</strong> ouvre ou ferme le nouveau <strong>MÉMENTO FOND</strong>. Il regroupe les raccourcis des paysages marins, des champs de lavande et des couleurs.</p>
+<h3>Atelier Formes — Des séries de neuf calques</h3>
+<p>Une scène peut désormais réunir plus de neuf formes. Placez par exemple le phare, la jetée et les bateaux, puis ajoutez les personnages dans une nouvelle série.</p>
+<ol>
+<li>En mode <strong>ÉDITION</strong>, appuyez sur <strong>Entrée</strong> pour ouvrir la fenêtre d’aplatissement.</li>
+<li>Cochez <strong>INCRUSTER SUR LE FOND</strong> pour intégrer les formes au fond. Laissez la case décochée pour conserver la composition aplatie séparément.</li>
+<li>Confirmez avec <strong>OUI</strong>, puis appuyez sur <strong>A</strong>. Les neuf calques sont de nouveau disponibles et les séries précédentes restent visibles.</li>
+</ol>
+<p><strong>Avant de confirmer</strong>, vérifiez la place de chaque forme. Après l’aplatissement, les formes de cette série ne peuvent plus être déplacées individuellement.</p>
+<h3>Atelier 3D — Moteur MAX</h3>
+<p>Le moteur évalue directement les formules et concentre le calcul sur le volume de chaque lobe lorsque ses limites sont connues. Pour les modèles complexes, qui peuvent compter jusqu’à <strong>128 lobes</strong>, il adapte la finesse du maillage à la mémoire disponible.</p>
+<p>Si l’ouverture d’un modèle à lobes indépendants a été interrompue, le moteur peut reprendre le calcul sur le processeur à la prochaine ouverture du même fichier.</p>
+<p>À l’enregistrement, VasareliMania propose désormais le <strong>nom du fichier ouvert</strong>. Si vous avez renommé un modèle, vous retrouvez ce nouveau nom dans la fenêtre de sauvegarde.</p>
+<div class="note-2026-12-24">
+<h3>Créations 3D autour d’Antiparos</h3>
+<p>Parmi les nouveaux modèles du bord de mer figurent le ferry <span lang="el">Αντίπαρος</span> (également en version sans hélices), la barque en bois, la petite jetée, le phare, la mouette et le demi-soleil couchant.</p>
+<p>Sur le port, la taverne <span lang="el">ΤΟ ΠΕΡΙΓΙΑΛΙ</span> accueille les danseurs grecs et les musiciens au bouzouki, au baglamas et à la lyre crétoise. Ces créations sont des fichiers <strong>.modele3d</strong> à charger séparément dans l’Atelier 3D.</p>
+</div>
+</section>
+<hr/>
+
 <!-- VERSION OFFICIELLE 2026.12.13 -->
 <section class="update" id="nouveautes-2026-12-13">
 <h2>13 décembre 2026 — Textures, paysages et dégradés 3D</h2>
@@ -1381,214 +1439,4 @@ et la création de nouveaux effets visuels.
 <!-- ===================================================== -->
 <h2>Version 2026.06.18</h2>
 <p>
-Cette version poursuit l'amélioration de l'ergonomie générale de VasareliMania,
-du système de sessions et de la stabilité de l'interface utilisateur.
-</p>
-<h3>Corrections et améliorations</h3>
-<ul>
-<li>
-Ajout d’un réglage de vitesse avant le replay des sessions.
-</li>
-<li>
-Les sessions rejouées restituent désormais un état de travail normal
-permettant de poursuivre immédiatement les expérimentations.
-</li>
-<li>
-Amélioration de la prise en compte des fonds,
-du mode Incrusté et des couleurs de toile lors du replay des sessions.
-</li>
-<li>
-Correction du bouton <b>RECORD</b>.
-</li>
-<li>
-Amélioration du centrage des dessins grâce à un réglage fin du centre X/Y.
-</li>
-<li>
-Amélioration de la présentation générale de l’interface.
-</li>
-<li>
-Bouton <b>Couleur Toile</b> mis en évidence au démarrage.
-</li>
-<li>
-Correction de l’affichage du texte « Couleur Toile »
-après relecture d’une session.
-</li>
-<li>
-Amélioration de la gestion des sessions <b>.vasareli</b>.
-</li>
-<li>
-Meilleure prise en compte des contrôles lors des relectures.
-</li>
-<li>
-Correction de plusieurs problèmes d’affichage liés aux replays.
-</li>
-<li>
-Amélioration de la stabilité générale de VasareliMania.
-</li>
-<li>
-Optimisations diverses de l’interface utilisateur.
-</li>
-<li>
-Ajout du clignotement de <b>Couleur Toile</b> au démarrage.
-</li>
-<li>
-Vitesse de fonctionnement retrouvée.
-</li>
-<li>
-Sessions et Replay toujours pleinement fonctionnels.
-</li>
-</ul>
-<p>
-Cette amélioration transforme la relecture d'une session
-en véritable point de départ pour de nouvelles créations.
-Une session peut être rejouée, puis immédiatement modifiée et enrichie
-afin de poursuivre les expérimentations.
-</p>
-<p>
-Cette mise à jour améliore le confort d'utilisation quotidien de VasareliMania
-tout en conservant la compatibilité avec les sessions enregistrées
-et le système Replay.
-</p>
-<hr/>
-<!-- ===================================================== -->
-<!-- VERSION 2026.06.14 -->
-<!-- ===================================================== -->
-<h2>Version 2026.06.14</h2>
-<p>
-Cette version apporte de nombreuses améliorations au système de sessions,
-au Replay et à la fluidité générale de VasareliMania.
-</p>
-<h3>Améliorations du système Replay</h3>
-<ul>
-<li>
-Button7 (<b>InvertCoul</b>) désormais pris en compte dans les sessions.
-</li>
-<li>
-Button75 (<b>TurboInvertColor / TurboInvertLD</b>)
-désormais pris en compte dans les sessions.
-</li>
-<li>
-Message <b>REPLAY EN COURS</b> stabilisé dans Panel5.
-</li>
-<li>
-Réintégration propre de <b>ResetEtatAvantReplay</b>.
-</li>
-<li>
-Suppression du clignotement des textures pendant les relectures.
-</li>
-<li>
-Suppression des flashs d'affichage pendant les sessions.
-</li>
-<li>
-Affichage uniquement à la fin de chaque :
-<br/>
-<b>----- FIN ETAT COMPLET -----</b>
-</li>
-<li>
-Relecture des sessions beaucoup plus fluide.
-</li>
-</ul>
-<p>
-Le système de sessions est désormais plus stable et plus agréable à utiliser.
-Les relectures sont plus fluides, les affichages parasites ont été supprimés
-et la prise en compte des boutons d'inversion permet une restitution plus fidèle
-des créations enregistrées.
-</p>
-<hr/>
-<!-- ===================================================== -->
-<!-- VERSION 2026.06.10 -->
-<!-- ===================================================== -->
-<h2>Version 2026.06.10</h2>
-<p>
-Cette version marque une étape importante dans l'évolution de VasareliMania,
-avec plusieurs améliorations majeures du logiciel,
-du système de sessions et du site Web.
-</p>
-<h3>Améliorations du système de sessions</h3>
-<ul>
-<li>
-Création automatique du dossier :
-<br/>
-<b>C:\Sessions VasareliMania</b>
-</li>
-<li>
-Support des fichiers <b>.vasareli</b>.
-</li>
-<li>
-Association automatique des fichiers <b>.vasareli</b>.
-</li>
-<li>
-Double-clic sur une session :
-<br/>
-ouverture automatique dans VasareliMania.
-</li>
-<li>
-Amélioration du système Replay
-<br/>
-(Pause / Reprise / Arrêt).
-</li>
-<li>
-Renommage du fichier d'installation :
-<br/>
-<b>VasareliMania-Setup.msi</b>
-</li>
-</ul>
-<p>
-Ces améliorations préparent l'arrivée d'une véritable bibliothèque
-de sessions permettant de sauvegarder, partager et rejouer
-des créations complètes réalisées avec VasareliMania.
-</p>
-<h3>Sessions enregistrables et rejouables</h3>
-<p>
-Un nouveau système de sessions permet d'enregistrer les actions effectuées
-dans le logiciel afin de pouvoir les rejouer ultérieurement.
-L'objectif est de retrouver exactement une création précédente,
-d'étudier sa construction étape par étape
-ou de poursuivre un travail interrompu.
-</p>
-<h3>Remaniement de l'interface utilisateur</h3>
-<p>
-L'interface a été progressivement réorganisée afin de rendre l'utilisation
-du logiciel plus intuitive.
-Les différents modes de création ont été clarifiés,
-plusieurs commandes ont été regroupées
-et de nouvelles pages d'aide sont désormais disponibles
-sur le site de VasareliMania.
-</p>
-<h3>Nouvelles fonctions de dégradés</h3>
-<p>
-De nombreuses améliorations ont été apportées au moteur de dégradés :
-</p>
-<ul>
-<li>nouveaux modes de dégradés</li>
-<li>inversion du sens des dégradés</li>
-<li>gestion améliorée des couleurs</li>
-<li>dégradés tricolores et quadricolores</li>
-<li>meilleure intégration avec les textures et motifs</li>
-<li>optimisations de vitesse de calcul</li>
-</ul>
-<p>
-Ces évolutions permettent d'obtenir des effets visuels plus riches,
-plus progressifs et plus proches de l'esprit de l'Op Art
-et de Victor Vasarely.
-</p>
-<h3>Développement du site Web VasareliMania</h3>
-<ul>
-<li>Page de présentation du projet</li>
-<li>Guide de démarrage</li>
-<li>Documentation sur les GIF animés</li>
-<li>Présentation du système de sessions</li>
-<li>Page d'exemples de sessions téléchargeables</li>
-<li>Galerie d'images</li>
-<li>Téléchargement direct du fichier MSI</li>
-</ul>
-<p>
-Le site continuera à s'enrichir au fil des prochaines versions.
-</p>
-</div>
-<div class="footer">
-Pierre Tcherukine © 2008-2026
-</div>
-</div>
-</body>
-</html>
+Cette version poursuit l'amélioration de l'ergonomie généra
