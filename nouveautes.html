@@ -2,6 +2,7 @@
 
 <html lang="fr">
 <head>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
 <meta charset="utf-8"/>
 <title>Nouveautés - VasareliMania</title>
 <style>
@@ -130,6 +131,15 @@ hr{
 .update-2026-12-24 ol{margin:5px 0 10px 20px;padding-left:18px;}
 .update-2026-12-24 .note-2026-12-24{margin-top:13px;border-top:1px solid #88402b;}
 @media(max-width:700px){.update-2026-12-24 table{font-size:13px;}.update-2026-12-24 th,.update-2026-12-24 td{padding-right:7px;}}
+.update-2026-12-28 table{width:100%;border-collapse:collapse;text-align:left;margin:8px 0 12px 0;font-size:15px;}
+.update-2026-12-28 th,.update-2026-12-28 td{padding:5px 12px 5px 0;border-bottom:1px solid #88402b;vertical-align:top;}
+.update-2026-12-28 th{color:#ffe7aa;}
+.update-2026-12-28 td:last-child,.update-2026-12-28 thead th:last-child{text-align:right;white-space:nowrap;}
+.update-2026-12-28 ol{margin:5px 0 10px 20px;padding-left:18px;}
+.update-2026-12-28 .note-2026-12-28{margin-top:13px;border-top:1px solid #88402b;}
+@media(max-width:700px){.update-2026-12-28 table{font-size:13px;}.update-2026-12-28 th,.update-2026-12-28 td{padding-right:7px;}}
+.update-2026-12-28 strong{color:#ffe7aa;}
+@media(max-width:540px){.update-2026-12-28 th,.update-2026-12-28 td{overflow-wrap:anywhere;}.update-2026-12-28 td:last-child{white-space:normal;}}
 </style>
 </head>
 <body>
@@ -139,6 +149,51 @@ hr{
 Retour accueil
 </a>
 <div class="text">
+<!-- VERSION OFFICIELLE 2026.12.28 -->
+<section class="update update-2026-12-28" id="nouveautes-2026-12-28">
+<h2>28 décembre 2026 — Paysages lunaires et martiens, ombres au sol et rovers</h2>
+<p class="release-note"><time datetime="2026-12-28">28 décembre 2026</time> · VM-R17 V28DN.2 MAX TEST · .NET Framework 4.8 · Évolutions depuis le 24 décembre</p>
+<h3>De la Lune à Mars</h3>
+<p>Dans <strong>TEXTURES FOND</strong>, ouvrez <strong>CIEL ÉTOILÉ ET GALAXIES 3D</strong>. Vous pouvez garder le <strong>CIEL SEUL</strong> ou faire apparaître un paysage lunaire ou martien. <strong>Maj + clic</strong> sur le bouton de la texture fait défiler ces trois choix.</p>
+<p><strong>Sur la Lune</strong>, choisissez entre Classique, Jour, Soleil rasant, Nuit étoilée et Jour étoilé. Essayez <strong>Soleil rasant</strong> pour faire ressortir les bords des cratères et les ombres des rochers.</p>
+<p>Pour voir les étoiles et les galaxies <strong>sur fond noir</strong>, cliquez sur <strong>COULEURS</strong> et choisissez le noir. Les astres restent visibles. <strong>Maj + clic sur COULEURS</strong> rétablit le dégradé bleu. <strong>COULEURS #</strong> règle séparément la teinte des étoiles et des galaxies.</p>
+<p><strong>Sur Mars</strong>, le ciel ocre du jour laisse place, au crépuscule, à un halo bleu autour du Soleil. Pour la nuit, choisissez <strong>Nuit étoilée</strong> ou <strong>Nuit et lueur verte</strong>. Le paysage classique reste disponible.</p>
+<h3>Cinq réglages du relief à la molette</h3>
+<p>En mode <strong>FOND</strong>, placez le pointeur sur <strong>IMAGE 1</strong>. Maintenez la touche indiquée et tournez la molette. Vous pouvez ainsi modifier le sol sans déplacer les étoiles ni les galaxies.</p>
+<table aria-label="Réglages des sols lunaire et martien sur Image 1">
+<thead>
+<tr><th scope="col">Commande</th><th scope="col">Réglage</th><th scope="col">Plage</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">Maj + molette</th><td>Hauteur de l’horizon</td><td>12 à 82&nbsp;%</td></tr>
+<tr><th scope="row">Alt + molette</th><td>Hauteur des crêtes au-dessus de l’horizon</td><td>0 à 250&nbsp;%</td></tr>
+<tr><th scope="row">H + molette</th><td>Relief du sol</td><td>25 à 200&nbsp;%</td></tr>
+<tr><th scope="row">T + molette</th><td>Taille des cratères ou des rochers</td><td>45 à 180&nbsp;%</td></tr>
+<tr><th scope="row">N + molette</th><td>Densité des cratères ou des rochers</td><td>10 à 220&nbsp;%</td></tr>
+</tbody>
+</table>
+<p>Réglez les crêtes à <strong>0&nbsp;%</strong> pour obtenir un horizon droit. Un clic droit sur <strong>IMAGE 1</strong> ouvre le <strong>MÉMENTO FOND</strong> avec les cinq raccourcis. <strong>RECORD</strong> mémorise le paysage et ses réglages pour les retrouver avec <strong>REJOUER</strong>.</p>
+<h3>Atelier 3D — Des ombres au sol réglables</h3>
+<p>L’ombre d’un astronaute part de ses bottes, celle du rover de ses roues. VasareliMania projette la silhouette du modèle sur le sol. Vous pouvez régler cette ombre indépendamment des ombres qui donnent du relief au modèle.</p>
+<ol>
+<li>Chargez un modèle à surface implicite dans l’<strong>Atelier 3D</strong>. Ouvrez <strong>3D TEMP. → FORMES</strong> et choisissez <strong>OMBRE AU SOL</strong>, au-dessus des neuf emplacements.</li>
+<li>Cochez <strong>Projeter l’ombre sur le sol</strong>. Réglez la direction, la longueur, l’opacité, le flou et la couleur. À <strong>0°</strong>, l’ombre part vers la droite. À <strong>90°</strong>, elle descend.</li>
+<li>Cliquez sur <strong>APPLIQUER</strong> pour voir le résultat. Rouvrez ensuite <strong>3D TEMP. → FORMES</strong> et choisissez un emplacement. Dans l’Atelier Formes, le modèle et son ombre se déplacent ensemble.</li>
+</ol>
+<p>Pour éclairer toute une scène avec le même Soleil, donnez la même direction aux ombres de l’atterrisseur, des astronautes et du rover. Enregistrez chaque modèle pour retrouver ses réglages à la prochaine ouverture. Pour modifier une ombre après le transfert, réglez-la dans l’Atelier 3D, puis transférez à nouveau le modèle.</p>
+<h3>Les phases de la Lune et des planètes</h3>
+<p>La forme photographique <strong>La Lune</strong>, la Terre, Vénus, Mars, Jupiter et Saturne ne montrent que leur partie éclairée. Le ciel de la composition reste visible du côté obscur, sans disque noir ni contour. Les anneaux de Saturne passent devant et derrière le globe selon leur inclinaison.</p>
+<p>Dans <strong>FORMES</strong>, utilisez <strong>P + molette</strong> pour changer la phase. La commande <strong>C + molette</strong> permet de nouveau de modifier la teinte de la fusée, de la soucoupe volante et de la nébuleuse spirale.</p>
+<div class="note-2026-12-28">
+<h3>Les nouveaux modèles spatiaux à 128 lobes</h3>
+<p>Pour composer une scène lunaire, placez l’atterrisseur, les deux astronautes en combinaison ivoire et le rover <strong>Apollo</strong>. Le véhicule existe en deux versions, vide ou avec les deux astronautes assis.</p>
+<p>Sur Mars, le rover <strong>Opportunity</strong> possède six roues, des suspensions articulées, des panneaux solaires aux cellules bien délimitées, des caméras panoramiques et un bras robotisé.</p>
+<p>Sur ce rover, <strong>A</strong> incline la suspension de −10° à +10° et <strong>B</strong> oriente les caméras de −40° à +40°. Le paramètre <strong>C</strong> accepte désormais les valeurs négatives pour les surfaces implicites. Essayez <strong>−0,100</strong> pour rapprocher l’outil du sol, <strong>0</strong> pour revenir à la position de départ et <strong>+0,100</strong> pour relever le bras.</p>
+<p>Ces créations sont des fichiers <strong>.modele3d</strong> à charger séparément dans l’Atelier 3D.</p>
+</div>
+</section>
+<hr/>
+
 <!-- VERSION OFFICIELLE 2026.12.24 -->
 <section class="update update-2026-12-24" id="nouveautes-2026-12-24">
 <h2>24 décembre 2026 — Paysages marins, calques et moteur 3D MAX</h2>
@@ -1439,4 +1494,214 @@ et la création de nouveaux effets visuels.
 <!-- ===================================================== -->
 <h2>Version 2026.06.18</h2>
 <p>
-Cette version poursuit l'amélioration de l'ergonomie généra
+Cette version poursuit l'amélioration de l'ergonomie générale de VasareliMania,
+du système de sessions et de la stabilité de l'interface utilisateur.
+</p>
+<h3>Corrections et améliorations</h3>
+<ul>
+<li>
+Ajout d’un réglage de vitesse avant le replay des sessions.
+</li>
+<li>
+Les sessions rejouées restituent désormais un état de travail normal
+permettant de poursuivre immédiatement les expérimentations.
+</li>
+<li>
+Amélioration de la prise en compte des fonds,
+du mode Incrusté et des couleurs de toile lors du replay des sessions.
+</li>
+<li>
+Correction du bouton <b>RECORD</b>.
+</li>
+<li>
+Amélioration du centrage des dessins grâce à un réglage fin du centre X/Y.
+</li>
+<li>
+Amélioration de la présentation générale de l’interface.
+</li>
+<li>
+Bouton <b>Couleur Toile</b> mis en évidence au démarrage.
+</li>
+<li>
+Correction de l’affichage du texte « Couleur Toile »
+après relecture d’une session.
+</li>
+<li>
+Amélioration de la gestion des sessions <b>.vasareli</b>.
+</li>
+<li>
+Meilleure prise en compte des contrôles lors des relectures.
+</li>
+<li>
+Correction de plusieurs problèmes d’affichage liés aux replays.
+</li>
+<li>
+Amélioration de la stabilité générale de VasareliMania.
+</li>
+<li>
+Optimisations diverses de l’interface utilisateur.
+</li>
+<li>
+Ajout du clignotement de <b>Couleur Toile</b> au démarrage.
+</li>
+<li>
+Vitesse de fonctionnement retrouvée.
+</li>
+<li>
+Sessions et Replay toujours pleinement fonctionnels.
+</li>
+</ul>
+<p>
+Cette amélioration transforme la relecture d'une session
+en véritable point de départ pour de nouvelles créations.
+Une session peut être rejouée, puis immédiatement modifiée et enrichie
+afin de poursuivre les expérimentations.
+</p>
+<p>
+Cette mise à jour améliore le confort d'utilisation quotidien de VasareliMania
+tout en conservant la compatibilité avec les sessions enregistrées
+et le système Replay.
+</p>
+<hr/>
+<!-- ===================================================== -->
+<!-- VERSION 2026.06.14 -->
+<!-- ===================================================== -->
+<h2>Version 2026.06.14</h2>
+<p>
+Cette version apporte de nombreuses améliorations au système de sessions,
+au Replay et à la fluidité générale de VasareliMania.
+</p>
+<h3>Améliorations du système Replay</h3>
+<ul>
+<li>
+Button7 (<b>InvertCoul</b>) désormais pris en compte dans les sessions.
+</li>
+<li>
+Button75 (<b>TurboInvertColor / TurboInvertLD</b>)
+désormais pris en compte dans les sessions.
+</li>
+<li>
+Message <b>REPLAY EN COURS</b> stabilisé dans Panel5.
+</li>
+<li>
+Réintégration propre de <b>ResetEtatAvantReplay</b>.
+</li>
+<li>
+Suppression du clignotement des textures pendant les relectures.
+</li>
+<li>
+Suppression des flashs d'affichage pendant les sessions.
+</li>
+<li>
+Affichage uniquement à la fin de chaque :
+<br/>
+<b>----- FIN ETAT COMPLET -----</b>
+</li>
+<li>
+Relecture des sessions beaucoup plus fluide.
+</li>
+</ul>
+<p>
+Le système de sessions est désormais plus stable et plus agréable à utiliser.
+Les relectures sont plus fluides, les affichages parasites ont été supprimés
+et la prise en compte des boutons d'inversion permet une restitution plus fidèle
+des créations enregistrées.
+</p>
+<hr/>
+<!-- ===================================================== -->
+<!-- VERSION 2026.06.10 -->
+<!-- ===================================================== -->
+<h2>Version 2026.06.10</h2>
+<p>
+Cette version marque une étape importante dans l'évolution de VasareliMania,
+avec plusieurs améliorations majeures du logiciel,
+du système de sessions et du site Web.
+</p>
+<h3>Améliorations du système de sessions</h3>
+<ul>
+<li>
+Création automatique du dossier :
+<br/>
+<b>C:\Sessions VasareliMania</b>
+</li>
+<li>
+Support des fichiers <b>.vasareli</b>.
+</li>
+<li>
+Association automatique des fichiers <b>.vasareli</b>.
+</li>
+<li>
+Double-clic sur une session :
+<br/>
+ouverture automatique dans VasareliMania.
+</li>
+<li>
+Amélioration du système Replay
+<br/>
+(Pause / Reprise / Arrêt).
+</li>
+<li>
+Renommage du fichier d'installation :
+<br/>
+<b>VasareliMania-Setup.msi</b>
+</li>
+</ul>
+<p>
+Ces améliorations préparent l'arrivée d'une véritable bibliothèque
+de sessions permettant de sauvegarder, partager et rejouer
+des créations complètes réalisées avec VasareliMania.
+</p>
+<h3>Sessions enregistrables et rejouables</h3>
+<p>
+Un nouveau système de sessions permet d'enregistrer les actions effectuées
+dans le logiciel afin de pouvoir les rejouer ultérieurement.
+L'objectif est de retrouver exactement une création précédente,
+d'étudier sa construction étape par étape
+ou de poursuivre un travail interrompu.
+</p>
+<h3>Remaniement de l'interface utilisateur</h3>
+<p>
+L'interface a été progressivement réorganisée afin de rendre l'utilisation
+du logiciel plus intuitive.
+Les différents modes de création ont été clarifiés,
+plusieurs commandes ont été regroupées
+et de nouvelles pages d'aide sont désormais disponibles
+sur le site de VasareliMania.
+</p>
+<h3>Nouvelles fonctions de dégradés</h3>
+<p>
+De nombreuses améliorations ont été apportées au moteur de dégradés :
+</p>
+<ul>
+<li>nouveaux modes de dégradés</li>
+<li>inversion du sens des dégradés</li>
+<li>gestion améliorée des couleurs</li>
+<li>dégradés tricolores et quadricolores</li>
+<li>meilleure intégration avec les textures et motifs</li>
+<li>optimisations de vitesse de calcul</li>
+</ul>
+<p>
+Ces évolutions permettent d'obtenir des effets visuels plus riches,
+plus progressifs et plus proches de l'esprit de l'Op Art
+et de Victor Vasarely.
+</p>
+<h3>Développement du site Web VasareliMania</h3>
+<ul>
+<li>Page de présentation du projet</li>
+<li>Guide de démarrage</li>
+<li>Documentation sur les GIF animés</li>
+<li>Présentation du système de sessions</li>
+<li>Page d'exemples de sessions téléchargeables</li>
+<li>Galerie d'images</li>
+<li>Téléchargement direct du fichier MSI</li>
+</ul>
+<p>
+Le site continuera à s'enrichir au fil des prochaines versions.
+</p>
+</div>
+<div class="footer">
+Pierre Tcherukine © 2008-2026
+</div>
+</div>
+</body>
+</html>
