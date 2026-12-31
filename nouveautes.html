@@ -159,6 +159,23 @@ hr{
       .update-2026-12-30 tbody tr th,.update-2026-12-30 tbody tr td {padding:0;border-bottom:0;}
       .update-2026-12-30 tbody tr td:last-child {width:auto;padding-top:3px;text-align:left;font-size:.9em;color:#ffdc8c;}
     }
+
+    .update-2026-12-31 strong,.update-2026-12-31 th {color:#ffe7aa;}
+    .update-2026-12-31 ol {padding-left:1.45em;margin:6px 0 10px;}
+    .update-2026-12-31 li {margin:4px 0;}
+    .update-2026-12-31 table {border-collapse:collapse;width:100%;margin:7px 0 12px;text-align:left;}
+    .update-2026-12-31 th,.update-2026-12-31 td {text-align:left;padding:6px 12px 6px 0;border-bottom:1px solid #88402b;vertical-align:top;}
+    .update-2026-12-31 th:first-child {width:15%;}
+    .update-2026-12-31 :is(p,li,h2,h3,td,th) {overflow-wrap:anywhere;}
+    .update-2026-12-31 td:first-of-type {width:23%;}
+    .update-2026-12-31 .note {margin-top:16px;border-top:1px solid #aa5a39;}
+    @media screen and (max-width:560px) {
+      .update-2026-12-31 table,.update-2026-12-31 tbody,.update-2026-12-31 td,.update-2026-12-31 th {display:block;}
+      .update-2026-12-31 thead {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);}
+      .update-2026-12-31 tbody tr {display:grid;grid-template-columns:5em 1fr;padding:8px 0;border-bottom:1px solid #88402b;}
+      .update-2026-12-31 tbody tr th:first-child,.update-2026-12-31 tbody tr td:first-of-type,.update-2026-12-31 tbody tr td {width:auto;padding:0;border-bottom:0;}
+      .update-2026-12-31 tbody tr td:last-child {grid-column:1 / -1;padding-top:3px;}
+    }
 </style>
 </head>
 <body>
@@ -168,6 +185,62 @@ hr{
 Retour accueil
 </a>
 <div class="text">
+<!-- VERSION OFFICIELLE 2026.12.31 -->
+<section class="update update-2026-12-31" id="nouveautes-2026-12-31">
+<h2>31 décembre 2026 — Viaduc ferroviaire et déplacements au pixel près</h2>
+<p class="release-note"><time datetime="2026-12-31">31 décembre 2026</time> · VM-R17 V28EG MAX TEST · .NET Framework 4.8 · Évolutions depuis le 30 décembre</p>
+  <section>
+    <h3>Une voie ferrée au-dessus de la rivière</h3>
+    <p>Un viaduc en pierre franchit la rivière. Les rails et les traverses se prolongent sur les deux rives. Les extrémités du viaduc prennent appui sur les berges et de petites rides entourent les piles qui plongent dans l’eau.</p>
+    <p>Dans <strong>FOND</strong>, ouvrez <strong>FLEURS GAZON RIVIÈRE LAC CIEL 3D</strong> et choisissez <strong>RIVIÈRE · VOIE FERRÉE ET PONT</strong>. Avec ou sans îlots, vous pouvez garder la route du village et son pont de bois. Les chemins des maisons rejoignent désormais la route principale sans interruption.</p>
+    <p><strong>Maj + clic sur DÉCORS</strong> ajoute ou retire la voie ferrée. Un clic simple masque ou rétablit l’ensemble des constructions.</p>
+  </section>
+
+  <section>
+    <h3>Aligner trois automotrices sur les rails</h3>
+    <ol>
+      <li>Dans l’<strong>Atelier 3D</strong>, chargez l’automotrice à hydrogène et cochez <strong>FOND sous 3D</strong>. Ajustez sa taille à celle du pont.</li>
+      <li>Avec <strong>3D TEMP. → FORMES</strong>, choisissez un emplacement. Dans l’<strong>Atelier Formes</strong>, ajoutez trois fois la même automotrice, chacune sur son propre calque.</li>
+      <li>En <strong>ÉDITION</strong>, sélectionnez un calque, placez l’automotrice à la souris puis relâchez le bouton. Utilisez <strong>↑ et ↓</strong> pour poser les roues sur les rails, puis <strong>← et →</strong> pour ajuster l’écart entre les voitures.</li>
+    </ol>
+    <p><strong>PLEIN ÉCRAN</strong> conserve la taille, la position et la transparence des trois calques. Le cadre jaune de sélection et les repères d’édition disparaissent de l’aperçu.</p>
+  </section>
+
+  <section>
+    <h3>Les flèches complètent la souris</h3>
+    <p>Après un déplacement à la souris, affinez la position au clavier. Maintenez une flèche pour répéter le déplacement.</p>
+    <table aria-label="Déplacements au clavier selon la vue">
+      <thead>
+        <tr><th scope="col">Vue</th><th scope="col">Touches</th><th scope="col">Action</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Formes</th><td>← ↑ ↓ →</td><td>Déplacer le calque sélectionné d’un pixel par appui.</td></tr>
+        <tr><th scope="row">3D</th><td>← ↑ ↓ →</td><td>Déplacer le modèle d’un pixel ou ajuster le dernier rectangle de sélection des contours.</td></tr>
+        <tr><th scope="row">3D</th><td>Maj + flèches</td><td>Déplacer le projecteur.</td></tr>
+        <tr><th scope="row">3D</th><td>Ctrl + ↑ ou ↓</td><td>Monter ou descendre le bord du masque DÉCOR d’un pixel.</td></tr>
+        <tr><th scope="row">Fond</th><td>← ou →</td><td>Décaler la rivière ou le lac de 1&nbsp;% par appui.</td></tr>
+        <tr><th scope="row">Fond</th><td>Maj + ↑ ou ↓</td><td>Déplacer l’horizon de 1&nbsp;% par appui.</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h3>Davantage de maisons et d’arbres à l’horizon</h3>
+    <p>Les arbres et les buissons sont plus nombreux sur les deux rives, surtout au loin. En choisissant <strong>ROUTE + MAISONS ISOLÉES</strong>, vous pouvez régler les deux groupes de maisons séparément.</p>
+    <ul>
+      <li><strong>I</strong> règle les maisons isolées entre les arbres, de <strong>0 à 48</strong>, avec 18 par défaut.</li>
+      <li><strong>M</strong> règle les maisons desservies par la route, de <strong>0 à 18</strong>. À zéro, la route et le pont restent en place.</li>
+    </ul>
+    <p>Les réglages <strong>TAILLE, CONTRASTE, DENSITÉ et ORIENTATION</strong> actualisent le dessin à la molette ou en faisant glisser le curseur, y compris au retour de l’Atelier 3D. Si le bandeau indique <strong>7/9 placées</strong>, sept maisons ont trouvé leur place sur les neuf demandées. Réduisez <strong>TAILLE</strong> pour en loger davantage.</p>
+  </section>
+
+  <section class="note">
+    <h3>Deux nouveaux modèles 3D</h3>
+    <p>L’<strong>automotrice à hydrogène H₂</strong> et le <strong>moulin à eau</strong> comptent chacun 128 lobes et trois couleurs par lobe. Les deux fichiers <strong>.modele3d</strong> se chargent séparément dans l’Atelier 3D.</p>
+  </section>
+</section>
+<hr/>
+
 <!-- VERSION 2026.12.30 -->
 <section class="update update-2026-12-30" id="nouveautes-2026-12-30">
 <h2>30 décembre 2026 — Rivière, village, lac et immersion des modèles 3D</h2>
