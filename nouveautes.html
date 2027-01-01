@@ -185,6 +185,53 @@ hr{
 Retour accueil
 </a>
 <div class="text">
+<!-- ADDITIF 2026.12.31 V28EI -->
+<section class="update update-2026-12-31" id="additif-2026-12-31">
+<h2>31 décembre 2026 — Additif · Rotation 3D à la souris</h2>
+<p class="release-note">VM-R17 V28EI MAX TEST · .NET Framework 4.8</p>
+  <section>
+    <h3>Atelier 3D · Faire tourner le modèle à la souris</h3>
+    <p><strong>Rotation libre alternative — Alt + glisser gauche</strong></p>
+    <p>Maintenez la touche <strong>Alt</strong> et faites glisser la souris sur l’image en gardant le bouton gauche enfoncé. Vous pouvez ainsi examiner l’intérieur d’une barque ou voir l’autre côté d’une locomotive.</p>
+    <p>Vous pouvez aussi faire tourner le modèle en déplaçant la souris avec la <strong>molette enfoncée</strong>.</p>
+    <p>Les angles <strong>X, Y et Z</strong> s’affichent sur la toile pendant le mouvement. <strong>Relâchez le bouton</strong> pour conserver l’orientation et retrouver le rendu détaillé. Pour retrouver l’orientation de départ, appuyez sur <strong>Échap</strong> avant de relâcher.</p>
+    <h3>Régler un seul axe</h3>
+    <p>Maintenez la touche choisie et faites glisser la souris avec le bouton gauche enfoncé. Les deux autres angles restent inchangés.</p>
+    <table aria-label="Rotation du modèle autour d’un seul axe">
+      <thead>
+        <tr><th scope="col">Touche</th><th scope="col">Mouvement</th><th scope="col">Effet sur le modèle</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">X</th><td>Haut ou bas</td><td>Basculer le modèle pour en voir le dessus ou le dessous.</td></tr>
+        <tr><th scope="row">Y</th><td>Gauche ou droite</td><td>Tourner le modèle pour en voir les côtés ou l’arrière.</td></tr>
+        <tr><th scope="row">Z</th><td>Gauche ou droite</td><td>Faire pivoter le modèle dans le plan de la toile.</td></tr>
+      </tbody>
+    </table>
+    <p>Pour déplacer le modèle, faites glisser la souris avec le bouton gauche enfoncé, sans appuyer sur une touche. Avec <strong>Maj</strong>, vous déplacez le projecteur. Avec <strong>Ctrl</strong>, vous ajustez la hauteur du masque <strong>DÉCOR</strong>. Un <strong>clic droit sur l’image</strong> ouvre le mémento mis à jour.</p>
+  </section>
+
+  <section>
+    <h3>Un aperçu plus léger pendant la rotation</h3>
+    <p>L’Atelier 3D réutilise la géométrie du modèle et répartit le calcul de l’aperçu entre plusieurs cœurs du processeur. Cette rotation est disponible pour les surfaces paramétriques et implicites, les polyèdres et les fichiers OBJ.</p>
+    <p><strong>Avant le transfert vers l’Atelier Formes</strong>, choisissez l’angle de vue dans l’Atelier 3D. La commande <strong>3D TEMP. → FORMES</strong> y envoie une image transparente que vous pouvez encore faire pivoter dans le plan de la toile.</p>
+  </section>
+
+  <section>
+    <h3>REJOUER · La rivière reste sous le viaduc</h3>
+    <p>En lecture normale comme en mode <strong>DIRECT</strong>, la session se termine désormais sur le paysage enregistré, même si elle a commencé dans <strong>FORMES</strong>. La rivière et le viaduc restent visibles derrière les automotrices.</p>
+  </section>
+
+  <section class="note">
+    <h3>Six nouveaux modèles 3D</h3>
+    <ul>
+      <li><strong>Sur les rails</strong> — la locomotive diesel BB 67613 en livrée Capitole, la voiture SNCF Capitole de première classe et l’autorail diesel Limousin.</li>
+      <li><strong>Sur l’eau</strong> — la péniche fluviale «&nbsp;Helena&nbsp;» à bandes rouges, la barque de pêche à moteur hors-bord et la barque à rames avec son filet fin ajouré.</li>
+    </ul>
+    <p>Chaque fichier <strong>.modele3d</strong> contient <strong>128 lobes</strong> avec un dégradé de <strong>trois couleurs par lobe</strong>.</p>
+  </section>
+</section>
+<hr/>
+
 <!-- VERSION OFFICIELLE 2026.12.31 -->
 <section class="update update-2026-12-31" id="nouveautes-2026-12-31">
 <h2>31 décembre 2026 — Viaduc ferroviaire et déplacements au pixel près</h2>
